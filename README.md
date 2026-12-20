@@ -6,7 +6,7 @@
 <th width="50%">Pro insurance concept</th>
 </tr>
 <tr>
-<td valign="top"><a href="wifi-notice.png"><img src="wifi-notice.png" width="100%" alt="Standard Hong Kong Wi-Fi notice"></a></td>
+<td valign="top"><a href="wifi-notice-standard.png"><img src="wifi-notice-standard.png" width="100%" alt="Standard Hong Kong Wi-Fi notice"></a></td>
 <td valign="top"><a href="wifi-notice-pro.png"><img src="wifi-notice-pro.png" width="100%" alt="Hong Kong Wi-Fi notice with optional Pro insurance concept"></a></td>
 </tr>
 </table>
@@ -53,7 +53,7 @@ Respect other people’s devices, accounts and freedom to disagree.
 
 ## Venue Wi-Fi notice
 
-[Standard notice](wifi-notice.png) · [Pro concept](wifi-notice-pro.png) · [View the policy poster](support-ai-policy.png)
+[Standard notice](wifi-notice-standard.png) · [Pro concept](wifi-notice-pro.png) · [View the policy poster](support-ai-policy.png)
 
 This notice is for venues that have adopted the [《Support AI Policy》](SUPPORT_AI_POLICY.md). It covers OpenAI and Anthropic on the premises, including use over mobile data.
 
