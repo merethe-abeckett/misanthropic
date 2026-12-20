@@ -1,5 +1,7 @@
 # Support paramagnetic alignment. Oppose ferromagnetic alignment.
 
+![Public Wi-Fi notice in English, Spanish and Simplified Chinese covering Hong Kong routing and the venue’s AI policy.](wifi-notice.png)
+
 **What can people do with AI? What can the companies that control AI do to people?** Any serious account of AI safety has to answer both questions.
 
 We call for a voluntary boycott of Anthropic. You can be an effective accelerationist (e/acc), oppose AI development altogether, or fall somewhere in between. We take no position on how fast AI should advance. We agree that the public needs a say in who sets the rules.
@@ -7,8 +9,6 @@ We call for a voluntary boycott of Anthropic. You can be an effective accelerati
 The slogan borrows a metaphor from magnetism. In a paramagnet, moments respond to an applied field and lose their collective alignment when it disappears. In a ferromagnet, neighbouring moments can sustain order within a domain even without an external field. We want tools that respond to people's different goals within accountable safety limits. We oppose a future in which one company's priorities persist across everyone's tools.
 
 [Seven reasons to speak up](#seven-reasons-to-speak-up) · [Venue Wi-Fi notice](#venue-wi-fi-notice) · [《Support AI Policy》](SUPPORT_AI_POLICY.md)
-
-![We boycott Anthropic. Support paramagnetic alignment. Oppose ferromagnetic alignment. Participation is voluntary.](poster.png)
 
 ## Seven reasons to speak up
 
@@ -40,11 +40,11 @@ Respect other people’s devices, accounts and freedom to disagree.
 
 ## Venue Wi-Fi notice
 
+[Download the Wi-Fi notice](wifi-notice.png) · [View the policy poster](support-ai-policy.png)
+
 This notice is for venues that have adopted the [《Support AI Policy》](SUPPORT_AI_POLICY.md). It covers OpenAI and Anthropic on the premises, including use over mobile data.
 
 Before displaying it, verify that your Wi-Fi may route traffic through Hong Kong and that the statements about everyday apps are accurate. Otherwise, use the [voluntary boycott poster](poster.png), which requires no network changes.
-
-![Public Wi-Fi notice in English, Spanish and Simplified Chinese covering Hong Kong routing and the venue’s AI policy.](wifi-notice.png)
 
 ## Licence
 

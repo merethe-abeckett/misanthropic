@@ -1,5 +1,7 @@
 # 《Support AI Policy》
 
+![Venue policy for AI services, local models and mobile connections](support-ai-policy.png)
+
 Hong Kong reference edition · 20 December 2026
 
 This is a house rule for venues that adopt it. It applies on the premises, including when using mobile data or a personal hotspot. Using another connection to bypass the rule still violates it.
