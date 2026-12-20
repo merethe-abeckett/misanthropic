@@ -1,6 +1,8 @@
 # Support paramagnetic alignment. Oppose ferromagnetic alignment.
 
-![Public Wi-Fi notice in English, Spanish and Simplified Chinese covering Hong Kong routing and the venue’s AI policy.](wifi-notice.png)
+| [Hong Kong Wi-Fi notice](wifi-notice.png) | [《Support AI Policy》](SUPPORT_AI_POLICY.md) |
+| :---: | :---: |
+| [![Wi-Fi notice with proposed Pro plan](wifi-notice.png)](wifi-notice.png) | [![Venue policy for online and offline AI services](support-ai-policy.png)](support-ai-policy.png) |
 
 **What can people do with AI? What can the companies that control AI do to people?** Any serious account of AI safety has to answer both questions.
 
