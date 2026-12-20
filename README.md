@@ -1,8 +1,15 @@
 # Support paramagnetic alignment. Oppose ferromagnetic alignment.
 
-| [Hong Kong Wi-Fi notice](wifi-notice.png) | [《Support AI Policy》](SUPPORT_AI_POLICY.md) |
-| :---: | :---: |
-| [![Wi-Fi notice with proposed Pro plan](wifi-notice.png)](wifi-notice.png) | [![Venue policy for online and offline AI services](support-ai-policy.png)](support-ai-policy.png) |
+<table>
+<tr>
+<th width="50%">Standard notice</th>
+<th width="50%">Pro insurance concept</th>
+</tr>
+<tr>
+<td valign="top"><a href="wifi-notice.png"><img src="wifi-notice.png" width="100%" alt="Standard Hong Kong Wi-Fi notice"></a></td>
+<td valign="top"><a href="wifi-notice-pro.png"><img src="wifi-notice-pro.png" width="100%" alt="Hong Kong Wi-Fi notice with optional Pro insurance concept"></a></td>
+</tr>
+</table>
 
 **Put these posters up where people decide whether to connect.** Even if someone thinks the warning is a bluff, it can make a real risk harder to ignore. A service may see a network location different from where its user is standing. You can make that point without changing your Wi-Fi.
 
@@ -46,7 +53,7 @@ Respect other people’s devices, accounts and freedom to disagree.
 
 ## Venue Wi-Fi notice
 
-[Download the Wi-Fi notice](wifi-notice.png) · [View the policy poster](support-ai-policy.png)
+[Standard notice](wifi-notice.png) · [Pro concept](wifi-notice-pro.png) · [View the policy poster](support-ai-policy.png)
 
 This notice is for venues that have adopted the [《Support AI Policy》](SUPPORT_AI_POLICY.md). It covers OpenAI and Anthropic on the premises, including use over mobile data.
 
