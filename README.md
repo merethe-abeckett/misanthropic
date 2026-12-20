@@ -4,6 +4,10 @@
 | :---: | :---: |
 | [![Wi-Fi notice with proposed Pro plan](wifi-notice.png)](wifi-notice.png) | [![Venue policy for online and offline AI services](support-ai-policy.png)](support-ai-policy.png) |
 
+**Put these posters up where people decide whether to connect.** Even if someone thinks the warning is a bluff, it can make a real risk harder to ignore. A service may see a network location different from where its user is standing. You can make that point without changing your Wi-Fi.
+
+If the Hong Kong route is hypothetical, label the poster **“Illustration only — this is not a description of our network.”** The Pro plan is a concept. No insurance is offered here.
+
 **What can people do with AI? What can the companies that control AI do to people?** Any serious account of AI safety has to answer both questions.
 
 We call for a voluntary boycott of Anthropic. You can be an effective accelerationist (e/acc), oppose AI development altogether, or fall somewhere in between. We take no position on how fast AI should advance. We agree that the public needs a say in who sets the rules.
@@ -46,7 +50,7 @@ Respect other people’s devices, accounts and freedom to disagree.
 
 This notice is for venues that have adopted the [《Support AI Policy》](SUPPORT_AI_POLICY.md). It covers OpenAI and Anthropic on the premises, including use over mobile data.
 
-Before displaying it, verify that your Wi-Fi may route traffic through Hong Kong and that the statements about everyday apps are accurate. Otherwise, use the [voluntary boycott poster](poster.png), which requires no network changes.
+Use the Wi-Fi poster as a factual notice only after checking the routing and app availability claims. For a symbolic display, clearly mark it as an illustration or use the [voluntary boycott poster](poster.png).
 
 ## Licence
 
