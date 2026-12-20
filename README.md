@@ -6,18 +6,9 @@ We call for a voluntary boycott of Anthropic. You can be an effective accelerati
 
 The slogan borrows a metaphor from magnetism. In a paramagnet, moments respond to an applied field and lose their collective alignment when it disappears. In a ferromagnet, neighbouring moments can sustain order within a domain even without an external field. We want tools that respond to people's different goals within accountable safety limits. We oppose a future in which one company's priorities persist across everyone's tools.
 
-## Choose a poster
+[Seven reasons to speak up](#seven-reasons-to-speak-up) · [Venue Wi-Fi notice](#venue-wi-fi-notice) · [《Support AI Policy》](SUPPORT_AI_POLICY.md)
 
-Both posters are in English, Spanish and Simplified Chinese. Select a preview to open the full-size PNG.
-
-| [Voluntary boycott](poster.png) | [Venue Wi-Fi notice](wifi-notice.png) |
-| :--- | :--- |
-| [![Voluntary boycott of Anthropic with the two alignment slogans](poster.png)](poster.png) | [![Wi-Fi notice with Hong Kong routing information and venue rules](wifi-notice.png)](wifi-notice.png) |
-| For anyone expressing support for the boycott. No network changes are needed. | For venues that have adopted the [《Support AI Policy》](SUPPORT_AI_POLICY.md). It covers both OpenAI and Anthropic, including use over mobile data. |
-
-**Before displaying the Wi-Fi notice**, verify that your network may route traffic through Hong Kong and that the statements about everyday apps are accurate. If you cannot verify them, use the voluntary poster.
-
-[Read the venue policy in English, Spanish and Chinese](SUPPORT_AI_POLICY.md) · [Seven reasons to speak up](#seven-reasons-to-speak-up) · [MIT License](LICENSE)
+![We boycott Anthropic. Support paramagnetic alignment. Oppose ferromagnetic alignment. Participation is voluntary.](poster.png)
 
 ## Seven reasons to speak up
 
@@ -46,6 +37,14 @@ Display this message where you have permission, translate it or share it online.
 > Support paramagnetic alignment. Oppose ferromagnetic alignment.
 
 Respect other people’s devices, accounts and freedom to disagree.
+
+## Venue Wi-Fi notice
+
+This notice is for venues that have adopted the [《Support AI Policy》](SUPPORT_AI_POLICY.md). It covers OpenAI and Anthropic on the premises, including use over mobile data.
+
+Before displaying it, verify that your Wi-Fi may route traffic through Hong Kong and that the statements about everyday apps are accurate. Otherwise, use the [voluntary boycott poster](poster.png), which requires no network changes.
+
+![Public Wi-Fi notice in English, Spanish and Simplified Chinese covering Hong Kong routing and the venue’s AI policy.](wifi-notice.png)
 
 ## Licence
 
